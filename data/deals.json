@@ -391,23 +391,6 @@
     "checkedAt": "2026-11-27T12:51:42Z"
   },
   {
-    "id": "subway-festive-meal-of-the-day-899-20261109",
-    "brand": "subway",
-    "title": "페스티브 오늘의 메뉴 $8.99 (6인치+음료+쿠키 2개)",
-    "price": "8.99",
-    "orig": "",
-    "start": "2026-11-09",
-    "end": "2026-12-04",
-    "how": "매장 주문 (풋롱 +$4)",
-    "code": "",
-    "source": "공식 사이트",
-    "url": "https://newsroom.subway.com/2026-11-09-Subway-Canada-Bakes-Up-a-Collaboration-with-Canadian-Designer-to-create-the-first-ever-Holiday-Bread-Coat,-Inspired-by-the-New-Holiday-Herb-Bread",
-    "region": "전국",
-    "needsCheck": true,
-    "addedBy": "ai",
-    "checkedAt": "2026-11-27T12:51:42Z"
-  },
-  {
     "orig": "",
     "code": "",
     "region": "전국",
@@ -457,6 +440,23 @@
     "needsCheck": true,
     "addedBy": "ai",
     "checkedAt": "2026-12-03T12:52:31Z"
+  },
+  {
+    "id": "subway-festive-meal-of-the-day-899-20261109",
+    "brand": "subway",
+    "title": "페스티브 오늘의 메뉴 $8.99 (6인치+음료+쿠키 2개)",
+    "price": "8.99",
+    "orig": "",
+    "start": "2026-11-09",
+    "end": "2026-12-11",
+    "how": "매장 주문 (풋롱 +$4)",
+    "code": "",
+    "source": "공식 사이트",
+    "url": "https://newsroom.subway.com/2026-11-09-Subway-Canada-Bakes-Up-a-Collaboration-with-Canadian-Designer-to-create-the-first-ever-Holiday-Bread-Coat,-Inspired-by-the-New-Holiday-Herb-Bread",
+    "region": "전국",
+    "needsCheck": true,
+    "addedBy": "ai",
+    "checkedAt": "2026-12-04T12:51:49Z"
   },
   {
     "orig": "",
@@ -644,6 +644,23 @@
     "needsCheck": true,
     "addedBy": "ai",
     "checkedAt": "2026-12-03T12:52:31Z"
+  },
+  {
+    "id": "mcd-home-alone-meal-3000-points-20261124",
+    "brand": "mcd",
+    "title": "홈 얼론 세트 앱으로 3번 주문 시 보너스 3,000포인트",
+    "price": "",
+    "orig": "",
+    "start": "2026-11-24",
+    "end": "2026-12-28",
+    "how": "앱 주문 (마이맥도날드 리워드)",
+    "code": "",
+    "source": "공식 사이트",
+    "url": "https://www.mcdonalds.com/ca/en-ca/getmoremcds/mymcdonaldsrewards.html",
+    "region": "전국",
+    "needsCheck": true,
+    "addedBy": "ai",
+    "checkedAt": "2026-12-04T12:51:49Z"
   },
   {
     "id": "bk-giftcard-3-coupons-20261201",
