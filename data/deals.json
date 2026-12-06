@@ -629,6 +629,23 @@
     "checkedAt": "2026-12-03T12:52:31Z"
   },
   {
+    "id": "other-nyfries-doordash-snack-poutine-bogo-20261216",
+    "brand": "other",
+    "title": "뉴욕 프라이즈 스낵 푸틴 + 펩시 콤보 1+1 (도어대시, 12/16 하루)",
+    "price": "",
+    "orig": "",
+    "start": "2026-12-16",
+    "end": "2026-12-16",
+    "how": "도어대시 배달 주문 (픽업 제외)",
+    "code": "",
+    "source": "공식 사이트",
+    "url": "https://about.doordash.com/en-ca/news/doordash-holiday-season-2026",
+    "region": "전국",
+    "needsCheck": false,
+    "addedBy": "ai",
+    "checkedAt": "2026-12-06T12:51:15Z"
+  },
+  {
     "id": "mcd-home-alone-meal-3000-points-20261124",
     "brand": "mcd",
     "title": "홈 얼론 세트 앱으로 3번 주문 시 보너스 3,000포인트",
