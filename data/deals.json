@@ -1,22 +1,5 @@
 [
   {
-    "id": "popeyes-honey-chicken-biscuit-20261102",
-    "brand": "popeyes",
-    "title": "허니 치킨 비스킷 $6.99 (기간 한정)",
-    "price": "6.99",
-    "orig": "",
-    "start": "2026-11-02",
-    "end": "2026-11-25",
-    "how": "매장·앱 주문",
-    "code": "",
-    "source": "뉴스",
-    "url": "https://www.newswire.ca/news-releases/popeyes-r-introduces-the-honey-chicken-biscuit-bringing-sweet-and-savoury-together-in-one-bold-bite-861686458.html",
-    "region": "전국",
-    "needsCheck": true,
-    "addedBy": "ai",
-    "checkedAt": "2026-11-18T12:52:28Z"
-  },
-  {
     "id": "jollibee-10pc-bucket-35-20261123",
     "brand": "jollibee",
     "title": "졸리 크리스피 치킨 10조각 버킷 $35",
@@ -559,6 +542,23 @@
     "needsCheck": true,
     "addedBy": "ai",
     "checkedAt": "2026-12-07T12:52:25Z"
+  },
+  {
+    "id": "fatburger-december-bonus-4000-points-20261201",
+    "brand": "fatburger",
+    "title": "12월 포인트 사용 시 보너스 4,000포인트 (12/1~20, 빅 팻 클럽)",
+    "price": "",
+    "orig": "",
+    "start": "2026-12-01",
+    "end": "2026-12-20",
+    "how": "앱 + 매장",
+    "code": "",
+    "source": "공식 사이트",
+    "url": "https://www.fatburgercanada.com/",
+    "region": "전국",
+    "needsCheck": true,
+    "addedBy": "ai",
+    "checkedAt": "2026-12-10T12:50:01Z"
   },
   {
     "id": "mcd-home-alone-meal-3000-points-20261124",
