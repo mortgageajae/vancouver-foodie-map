@@ -561,6 +561,23 @@
     "checkedAt": "2026-12-10T12:50:01Z"
   },
   {
+    "id": "bk-17-days-holiday-deals-20261209",
+    "brand": "bk",
+    "title": "17일간 홀리데이 딜: 매일 바뀌는 BK 앱 오퍼 (12/9~25, 예: 치즈 토츠 4개+너겟 4개 $5, 와퍼 주니어 1+1)",
+    "price": "",
+    "orig": "",
+    "start": "2026-12-09",
+    "end": "2026-12-25",
+    "how": "앱 쿠폰",
+    "code": "",
+    "source": "RFD",
+    "url": "https://forums.redflagdeals.com/burger-king-bogo-whopper-jr-thursday-december-10-17-days-holiday-deals-2836111/",
+    "region": "전국",
+    "needsCheck": true,
+    "addedBy": "ai",
+    "checkedAt": "2026-12-11T12:51:16Z"
+  },
+  {
     "id": "mcd-home-alone-meal-3000-points-20261124",
     "brand": "mcd",
     "title": "홈 얼론 세트 앱으로 3번 주문 시 보너스 3,000포인트",
