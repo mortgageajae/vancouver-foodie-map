@@ -357,6 +357,23 @@
     "checkedAt": "2026-12-14T12:51:36Z"
   },
   {
+    "id": "kfc-11-days-app-deals-20261211",
+    "brand": "kfc",
+    "title": "11 Days of App Deals: 매일 바뀌는 KFC 앱 딜 (12/11~21, 예: $25 이상 $5 할인)",
+    "price": "",
+    "orig": "",
+    "start": "2026-12-11",
+    "end": "2026-12-21",
+    "how": "앱 쿠폰",
+    "code": "",
+    "source": "RFD",
+    "url": "https://forums.redflagdeals.com/kfc-save-5-25-spend-december-13-11-days-glitchy-app-deals-2836114/",
+    "region": "전국",
+    "needsCheck": true,
+    "addedBy": "ai",
+    "checkedAt": "2026-12-17T12:52:27Z"
+  },
+  {
     "id": "wendys-12-days-of-holi-deals-20261213",
     "brand": "wendys",
     "title": "12 Days of Holi-Deals: 매일 바뀌는 앱 데일리 딜 (12/13~24, 하루 1개)",
@@ -389,6 +406,23 @@
     "needsCheck": true,
     "addedBy": "ai",
     "checkedAt": "2026-12-11T12:51:16Z"
+  },
+  {
+    "id": "kfc-whole-friggin-chicken-3499-20261221",
+    "brand": "kfc",
+    "title": "홀 치킨(통닭) + 감자튀김·매시드포테이토·그레이비 $34.99 (12/21부터 사전 주문, 12/24·26·27 픽업, 밴쿠버 참여 매장)",
+    "price": "34.99",
+    "orig": "",
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "how": "앱/웹 사전 주문 (KFC 리워드 회원, 매장 픽업)",
+    "code": "",
+    "source": "뉴스",
+    "url": "https://www.globenewswire.com/news-release/2026/12/15/3421407/0/en/kfc-canada-unveils-the-whole-friggin-chicken-its-most-exclusive-holiday-drop-yet.html",
+    "region": "BC",
+    "needsCheck": true,
+    "addedBy": "ai",
+    "checkedAt": "2026-12-17T12:52:27Z"
   },
   {
     "id": "mcd-home-alone-meal-3000-points-20261124",
