@@ -187,6 +187,23 @@
     "checkedAt": "2026-12-10T12:50:01Z"
   },
   {
+    "id": "kfc-11-days-app-deals-20261211",
+    "brand": "kfc",
+    "title": "11 Days of App Deals: 매일 바뀌는 KFC 앱 딜 (12/11~21, 예: $25 이상 $5 할인)",
+    "price": "",
+    "orig": "",
+    "start": "2026-12-11",
+    "end": "2026-12-21",
+    "how": "앱 쿠폰",
+    "code": "",
+    "source": "RFD",
+    "url": "https://forums.redflagdeals.com/kfc-save-5-25-spend-december-13-11-days-glitchy-app-deals-2836114/",
+    "region": "전국",
+    "needsCheck": true,
+    "addedBy": "ai",
+    "checkedAt": "2026-12-17T12:52:27Z"
+  },
+  {
     "id": "subway-2-footlong-1499-20261111",
     "title": "풋롱 2개 $14.99 (콜드컷·베지·햄)",
     "price": "14.99",
@@ -338,23 +355,6 @@
     "needsCheck": true,
     "addedBy": "ai",
     "checkedAt": "2026-12-14T12:51:36Z"
-  },
-  {
-    "id": "kfc-11-days-app-deals-20261211",
-    "brand": "kfc",
-    "title": "11 Days of App Deals: 매일 바뀌는 KFC 앱 딜 (12/11~21, 예: $25 이상 $5 할인)",
-    "price": "",
-    "orig": "",
-    "start": "2026-12-11",
-    "end": "2026-12-21",
-    "how": "앱 쿠폰",
-    "code": "",
-    "source": "RFD",
-    "url": "https://forums.redflagdeals.com/kfc-save-5-25-spend-december-13-11-days-glitchy-app-deals-2836114/",
-    "region": "전국",
-    "needsCheck": true,
-    "addedBy": "ai",
-    "checkedAt": "2026-12-17T12:52:27Z"
   },
   {
     "id": "wendys-12-days-of-holi-deals-20261213",
@@ -509,6 +509,23 @@
     "source": "공식 사이트",
     "url": "https://www.mcdonalds.com/ca/en-ca/deals-and-promotions.html",
     "needsCheck": false
+  },
+  {
+    "id": "other-nyfries-giftcard-free-snack-poutine-20261219",
+    "brand": "other",
+    "title": "뉴욕 프라이즈 기프트카드 $25 이상 구매 시 스낵 푸틴 무료 쿠폰 (쿠폰은 2027/1/2~2/28 매장 사용)",
+    "price": "0",
+    "orig": "",
+    "start": "2026-12-19",
+    "end": "2026-12-31",
+    "how": "매장 주문",
+    "code": "",
+    "source": "공식 사이트",
+    "url": "https://www.newyorkfries.com/promotions",
+    "region": "전국",
+    "needsCheck": true,
+    "addedBy": "ai",
+    "checkedAt": "2026-12-19T12:52:07Z"
   },
   {
     "id": "panago-giftcard-free-cheezy-bread-20261126",
