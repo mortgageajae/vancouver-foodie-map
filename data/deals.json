@@ -1,22 +1,5 @@
 [
   {
-    "orig": "",
-    "code": "",
-    "region": "전국",
-    "addedBy": "ai",
-    "checkedAt": "2026-11-29T12:51:42Z",
-    "id": "kfc-60pc-popcorn-bucket-10-20261128",
-    "brand": "kfc",
-    "title": "팝콘치킨 60조각 버킷 $10",
-    "price": "10",
-    "start": "2026-11-28",
-    "end": "2026-12-05",
-    "how": "앱·웹 주문 (Good Cluckin' Deals)",
-    "source": "공식 사이트",
-    "url": "https://www.kfc.ca/menu/good-cluckin-deals",
-    "needsCheck": true
-  },
-  {
     "id": "dominos-bogo-1-20261123",
     "brand": "dominos",
     "title": "피자 1판 사면 두 번째 피자 $1",
