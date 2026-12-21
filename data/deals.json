@@ -1,22 +1,5 @@
 [
   {
-    "id": "dominos-bogo-1-20261123",
-    "brand": "dominos",
-    "title": "피자 1판 사면 두 번째 피자 $1",
-    "price": "1",
-    "orig": "",
-    "start": "2026-11-23",
-    "end": "2026-12-06",
-    "how": "온라인 주문 + 코드 입력",
-    "code": "BOGO1",
-    "source": "RFD",
-    "url": "https://forums.redflagdeals.com/viewtopic.php?t=2833462",
-    "region": "전국",
-    "needsCheck": false,
-    "addedBy": "ai",
-    "checkedAt": "2026-11-29T12:51:42Z"
-  },
-  {
     "id": "bk-doordash-bacon-king-bogo-20261208",
     "brand": "bk",
     "title": "베이컨 킹 1+1 (도어대시 주문, 12/8 하루)",
