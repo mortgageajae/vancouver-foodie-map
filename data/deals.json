@@ -284,9 +284,9 @@
     "source": "공식 사이트",
     "url": "https://www.panago.com/menu/value-deals",
     "region": "BC",
-    "needsCheck": true,
+    "needsCheck": false,
     "addedBy": "ai",
-    "checkedAt": "2026-12-29T12:52:00Z"
+    "checkedAt": "2026-12-30T12:54:57Z"
   },
   {
     "id": "bk-giftcard-3-coupons-20261201",
@@ -406,7 +406,7 @@
     "region": "전국",
     "needsCheck": false,
     "addedBy": "ai",
-    "checkedAt": "2026-11-04T12:51:27Z"
+    "checkedAt": "2026-12-30T12:54:57Z"
   },
   {
     "id": "chipotle-newyear-free-delivery-20261226",
@@ -424,6 +424,23 @@
     "needsCheck": false,
     "addedBy": "ai",
     "checkedAt": "2026-12-27T12:51:13Z"
+  },
+  {
+    "id": "pizzahut-rewards-free-medium-coupon-20261223",
+    "brand": "pizzahut",
+    "title": "헛 리워드: 12/23~31 온라인 주문 시 미디엄 피자 1+1 쿠폰 (1/1~10 사용, 스터프드 크러스트 제외)",
+    "price": "",
+    "orig": "",
+    "start": "2026-12-23",
+    "end": "2026-12-31",
+    "how": "온라인/앱 주문 (리워드 회원, 쿠폰 이메일 발송)",
+    "code": "",
+    "source": "RFD",
+    "url": "https://forums.redflagdeals.com/pizza-hut-pizza-hut-rewards-members-order-now-get-coupon-bogo-free-medium-pizza-valid-jan-1-10-2837750/",
+    "region": "전국",
+    "needsCheck": true,
+    "addedBy": "ai",
+    "checkedAt": "2026-12-30T12:54:57Z"
   },
   {
     "id": "fatburger-giftcard-5-fatcash-20261123",
@@ -470,11 +487,11 @@
     "start": "2026-11-11",
     "end": "2027-01-03",
     "source": "공식 사이트",
-    "url": "https://www.savealoonie.com/food/fast-food-coupons/subway-coupons-offers/",
+    "url": "https://www.subway.com/en-ca/modals/terms-and-conditions-promo-card-2.plain.html",
     "region": "전국",
-    "needsCheck": true,
+    "needsCheck": false,
     "addedBy": "ai",
-    "checkedAt": "2026-12-29T12:52:00Z"
+    "checkedAt": "2026-12-30T12:54:57Z"
   },
   {
     "orig": "",
@@ -596,6 +613,23 @@
     "checkedAt": "2026-11-29T12:51:42Z"
   },
   {
+    "id": "subway-3sub-free-footlong-20261221",
+    "brand": "subway",
+    "title": "풋롱 2개 사면 풋롱 1개 무료 (코드 3SUBS)",
+    "price": "0",
+    "orig": "",
+    "start": "2026-12-21",
+    "end": "2027-01-03",
+    "how": "코드 입력 (매장·온라인, 무료 풋롱은 같거나 낮은 가격)",
+    "code": "3SUBS",
+    "source": "공식 사이트",
+    "url": "https://www.subway.com/en-ca/modals/terms-and-conditions-promo-card-1.plain.html",
+    "region": "전국",
+    "needsCheck": false,
+    "addedBy": "ai",
+    "checkedAt": "2026-12-30T12:54:57Z"
+  },
+  {
     "id": "kfc-big-crunch-595-20261226",
     "brand": "kfc",
     "title": "빅 크런치 샌드위치 $5.95",
@@ -628,6 +662,23 @@
     "needsCheck": false,
     "addedBy": "ai",
     "checkedAt": "2026-12-23T12:52:11Z"
+  },
+  {
+    "id": "subway-festive-meal-of-the-day-899-20261230",
+    "brand": "subway",
+    "title": "페스티브 오늘의 세트 $8.99 (오늘의 6인치 + 칩 또는 쿠키 2개 + 음료, 풋롱 +$4)",
+    "price": "8.99",
+    "orig": "",
+    "start": "2026-12-30",
+    "end": "2027-01-06",
+    "how": "매장 주문 (가격은 앱 확인)",
+    "code": "",
+    "source": "공식 사이트",
+    "url": "https://www.subway.com/en-ca/",
+    "region": "전국",
+    "needsCheck": true,
+    "addedBy": "ai",
+    "checkedAt": "2026-12-30T12:54:57Z"
   },
   {
     "orig": "",
