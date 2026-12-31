@@ -1,22 +1,5 @@
 [
   {
-    "id": "other-nyfries-doordash-snack-poutine-bogo-20261216",
-    "brand": "other",
-    "title": "뉴욕 프라이즈 스낵 푸틴 + 펩시 콤보 1+1 (도어대시, 12/16 하루)",
-    "price": "",
-    "orig": "",
-    "start": "2026-12-16",
-    "end": "2026-12-16",
-    "how": "도어대시 배달 주문 (픽업 제외)",
-    "code": "",
-    "source": "공식 사이트",
-    "url": "https://about.doordash.com/en-ca/news/doordash-holiday-season-2026",
-    "region": "전국",
-    "needsCheck": false,
-    "addedBy": "ai",
-    "checkedAt": "2026-12-06T12:51:15Z"
-  },
-  {
     "id": "tims-12-days-of-tims-20261207",
     "brand": "tims",
     "title": "12 Days of Tims: 매일 바뀌는 앱 데일리 오퍼 (12/7~18, 팀스 리워드 회원)",
@@ -768,5 +751,22 @@
     "always": true,
     "addedBy": "admin",
     "checkedAt": "2026-10-31T18:02:42Z"
+  },
+  {
+    "id": "mcd-2-evm-18-20261231",
+    "brand": "mcd",
+    "title": "빅맥·맥너겟 6조각 세트 2개 $18",
+    "price": "18",
+    "orig": "",
+    "start": "2026-12-31",
+    "end": "2027-02-01",
+    "how": "매장 주문 (배달 제외, 세금 별도)",
+    "code": "",
+    "source": "공식 사이트",
+    "url": "https://www.mcdonalds.com/ca/en-ca/deals-and-promotions.html",
+    "region": "전국",
+    "needsCheck": true,
+    "addedBy": "ai",
+    "checkedAt": "2026-12-31T12:51:37Z"
   }
 ]
