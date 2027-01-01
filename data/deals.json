@@ -664,6 +664,23 @@
     "checkedAt": "2026-12-30T12:54:57Z"
   },
   {
+    "id": "popeyes-8pc-signature-1999-20270101",
+    "brand": "popeyes",
+    "title": "시그니처 치킨 8조각 $19.99",
+    "price": "19.99",
+    "orig": "",
+    "start": "2027-01-01",
+    "end": "2027-01-08",
+    "how": "앱 쿠폰 (주 1회, 배달 제외)",
+    "code": "",
+    "source": "RFD",
+    "url": "https://forums.redflagdeals.com/viewtopic.php?t=2838709",
+    "region": "전국",
+    "needsCheck": true,
+    "addedBy": "ai",
+    "checkedAt": "2027-01-01T12:51:31Z"
+  },
+  {
     "orig": "",
     "code": "6OFF40",
     "region": "전국",
@@ -768,5 +785,23 @@
     "needsCheck": true,
     "addedBy": "ai",
     "checkedAt": "2026-12-31T12:51:37Z"
+  },
+  {
+    "id": "tacobell-2-taco-tuesday-20270101",
+    "brand": "tacobell",
+    "title": "화요일 타코 $2 (크런치·소프트, 주문당 10개)",
+    "price": "2",
+    "orig": "",
+    "start": "2027-01-01",
+    "end": "2027-02-09",
+    "how": "앱 + 매장 (매주 화요일)",
+    "code": "",
+    "source": "공식 앱",
+    "url": "https://www.tacobell.ca/en/app",
+    "region": "전국",
+    "needsCheck": true,
+    "always": true,
+    "addedBy": "ai",
+    "checkedAt": "2027-01-01T12:51:31Z"
   }
 ]
